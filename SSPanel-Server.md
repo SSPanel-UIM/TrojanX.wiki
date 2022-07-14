@@ -48,7 +48,8 @@
         ],
         "max_early_data": 16384,
         "session_cache_size": 1024,
-        "max_fragment_size": 1460
+        "max_fragment_size": 1460,
+        "prefer_server_cipher": true
     }
 }
 ```
@@ -68,3 +69,4 @@
 - `max_early_data`: early data max size, set to 0 to disable (default: 0)
 - `session_cache_size`: server session max cache size. (default: 0, no cache)
 - `max_fragment_size`: TLS max fragment size, set to TCP MSS would improve latency. (default: 64KiB)
+- `prefer_server_cipher`: ignore client cipher order (default: false)
